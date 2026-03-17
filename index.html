@@ -12,9 +12,9 @@
         *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
 
         :root {
-            --orange: #d8613c;
-            --orange-dark: #be4f2c;
-            --orange-light: #f07a50;
+            --orange: #ed2323;
+            --orange-dark: #c41a1a;
+            --orange-light: #f54040;
             --black: #0a0a0a;
             --dark: #141414;
             --white: #ffffff;
@@ -46,8 +46,10 @@
             display: flex; align-items: center; gap: 10px;
         }
         .header-logo img {
-            height: 40px; object-fit: contain;
-            filter: brightness(0) invert(1);
+            height: 44px; object-fit: contain;
+            background: white;
+            padding: 5px 10px;
+            border-radius: 8px;
         }
         .logo-text {
             color: white;
@@ -426,7 +428,7 @@
         .why-feature { display: flex; gap: 18px; align-items: flex-start; }
         .why-icon {
             width: 52px; height: 52px; flex-shrink: 0;
-            background: #fff4f0;
+            background: #fff0f0;
             border-radius: 14px;
             display: flex; align-items: center; justify-content: center;
         }
@@ -603,7 +605,7 @@
             flex-wrap: wrap; gap: 24px;
         }
         .footer-brand { display: flex; align-items: center; gap: 12px; }
-        .footer-brand img { height: 34px; filter: brightness(0) invert(1); }
+        .footer-brand img { height: 38px; object-fit: contain; background: white; padding: 5px 10px; border-radius: 8px; }
         .footer-brand-text {
             font-family: var(--font-display);
             font-weight: 900; font-size: 1.25rem;
@@ -1091,7 +1093,7 @@
     <div class="footer-inner">
         <div class="footer-brand">
             <img src="logo.png" alt="Planet Car" onerror="this.style.display='none'">
-            <div class="footer-brand-text">PLANET<span>CAR</span></div>
+            
         </div>
         <div class="footer-links">
             <a href="#servicos">Serviços</a>
